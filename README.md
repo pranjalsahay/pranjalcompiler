@@ -55,3 +55,7 @@ npm run dev
 6. **Dataset Explorer (`/data`)**:
    - Paginated browser over all intervals with filtering by program and spilled-only intervals.
    - Summary cards displaying per-program spill rates.
+
+## Project Documentation
+
+📄 [Video Link](https://drive.google.com/file/d/1B-080gCCUN6MqNyu8sr--2JTNWC12aQa/view?usp=drivesdk)
