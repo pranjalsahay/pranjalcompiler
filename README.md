@@ -4,6 +4,16 @@ Compiler Design project, Team 8 (VIT Vellore): Mohammed Affan (24BAI0014), Vishr
 
 A CPU has only a few registers, so a compiler must decide which variables to keep in memory instead ("spill"). LLVM's Greedy register allocator decides this with a hand-written score, the spill weight. We instrumented LLVM 19.1.7 to record its decisions on 74 C programs (18,628 variables, 961 spilled), trained a random forest to predict them, compiled a small decision tree back into the allocator, and tested acting on its predictions.
 
+## Table of Contents
+
+1. [Repository Contents](#repository-contents)
+2. [System Requirements](#system-requirements)
+3. [Web Dashboard](#1-web-dashboard)
+4. [Reproduce the ML Results](#2-reproduce-the-ml-results-no-llvm-needed)
+5. [Live Demo](#3-live-demo-the-model-inside-llvm-linux-or-wsl)
+6. [Rebuild LLVM and Dataset](#4-rebuild-llvm-and-the-dataset-optional)
+7. [Documentation and Video](#documentation-and-video)
+8. 
 | Result | Value |
 | --- | --- |
 | Random forest, PR-AUC on programs never seen in training (50 rounds) | **0.855 ± 0.036** |
